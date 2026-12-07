@@ -4,10 +4,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sumana Sahoo | Resume</title>
-    
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap">
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* Resume page styled to match the Word CV */
+        .cv-paper {
+            background: #ffffff;
+            border-radius: 4px;
+            border: 1px solid #e4e4e4;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+            backdrop-filter: none; -webkit-backdrop-filter: none;
+            padding: 56px 64px;
+            font-family: Cambria, 'Source Serif 4', Georgia, 'Times New Roman', serif;
+            font-size: 15px; line-height: 1.45; color: #1A1A14;
+        }
+        .cv-paper:hover { transform: none; box-shadow: 0 6px 24px rgba(0,0,0,0.12); }
+        .cv-paper a { color: #1A1A14; }
+        .cv-head { text-align: center; border-bottom: 1px solid #BFBFBF; padding-bottom: 12px; margin-bottom: 6px; }
+        .cv-head h1 { font-size: 32px; letter-spacing: 1.5px; text-transform: uppercase; margin: 0 0 4px; font-weight: 700; color: #1A1A14; }
+        .cv-head .cv-tagline { font-style: italic; color: #444444; margin: 0 0 6px; }
+        .cv-head .cv-contact { color: #444444; font-size: 14px; margin: 0; }
+        .cv-head .cv-contact a { color: #444444; }
+        .cv-head .cv-sep { margin: 0 8px; color: #999; }
+        .cv-section h2 {
+            color: #22331B; font-size: 15px; font-weight: 700; letter-spacing: 1.6px;
+            text-transform: uppercase; border-bottom: 1px solid #22331B;
+            padding-bottom: 3px; margin: 24px 0 10px;
+        }
+        .cv-entry { margin-bottom: 9px; }
+        .cv-row { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; }
+        .cv-title { font-weight: 700; }
+        .cv-date { white-space: nowrap; color: #1A1A14; }
+        .cv-sub { font-style: italic; color: #444444; font-size: 14px; }
+        .cv-indent { padding-left: 18px; }
+        .cv-desc { margin: 2px 0 0; color: #444444; font-size: 14px; }
+        .cv-line { margin: 0 0 4px; }
+        .cv-pub { margin: 0 0 8px; padding-left: 18px; text-indent: -18px; font-size: 14px; }
+        .cv-pub a { color: #1A1A14; text-decoration: none; }
+        .cv-pub a:hover { text-decoration: underline; }
+        @media (max-width: 700px) {
+            .cv-paper { padding: 28px 20px; }
+            .cv-row { flex-direction: column; gap: 0; }
+            .cv-date { color: #666; font-size: 14px; }
+            .cv-head h1 { font-size: 26px; }
+            .cv-head .cv-contact { overflow-wrap: anywhere; }
+        }
+    </style>
 </head>
 <body>
 
@@ -19,388 +63,85 @@
         <a href="blog.html">Blog</a>
     </nav>
 
-    <div class="container">
-        
-<h1 style="text-align: center; border-bottom: 2px solid #2c3e50; padding-bottom: 10px;">Sumana Sahoo</h1>
-<p style="text-align: center; font-style: italic; margin-bottom: 15px;">
-    PhD Candidate, Natural Resources and Sustainability<br>
-    University of Alaska Fairbanks
-</p>
+    <div class="container cv-paper">
 
-<div style="text-align: center; margin-top: 12px;">
-    
-    <a href="mailto:ssahoo2@alaska.edu" title="Email Me"
-       style="display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; background-color: #2c3e50; color: #ffffff; border-radius: 50%; margin: 0 10px; text-decoration: none; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: transform 0.2s, background-color 0.2s;"
-       onmouseover="this.style.transform='scale(1.1)'; this.style.backgroundColor='#34495e';"
-       onmouseout="this.style.transform='scale(1)'; this.style.backgroundColor='#2c3e50';">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor" width="20" height="20">
-            <path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/>
-        </svg>
-    </a>
+        <header class="cv-head">
+            <h1>Sumana Sahoo</h1>
+            <p class="cv-tagline">PhD Candidate, Natural Resources &amp; Sustainability · University of Alaska Fairbanks</p>
+            <p class="cv-contact">
+                <a href="mailto:ssahoo2@alaska.edu" style="text-decoration:none">ssahoo2@alaska.edu</a><span class="cv-sep">|</span><a href="https://github.com/Sumana18" target="_blank">github.com/Sumana18</a><span class="cv-sep">|</span><a href="https://linkedin.com/in/sumana-sahoo-geo" target="_blank">linkedin.com/in/sumana-sahoo-geo</a><span class="cv-sep">|</span><a href="https://orcid.org/0000-0003-3655-9415" target="_blank">ORCID: 0000-0003-3655-9415</a>
+            </p>
+        </header>
 
-    <a href="https://github.com/Sumana18" target="_blank" title="GitHub"
-       style="display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; background-color: #24292e; color: #ffffff; border-radius: 50%; margin: 0 10px; text-decoration: none; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: transform 0.2s, background-color 0.2s;"
-       onmouseover="this.style.transform='scale(1.1)'; this.style.backgroundColor='#404448';"
-       onmouseout="this.style.transform='scale(1)'; this.style.backgroundColor='#24292e';">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512" fill="currentColor" width="22" height="22">
-            <path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/>
-        </svg>
-    </a>
-
-    <a href="https://linkedin.com/in/sumana-sahoo-geo" target="_blank" title="LinkedIn"
-       style="display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; background-color: #0077b5; color: #ffffff; border-radius: 50%; margin: 0 10px; text-decoration: none; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: transform 0.2s, background-color 0.2s;"
-       onmouseover="this.style.transform='scale(1.1)'; this.style.backgroundColor='#0094e3';"
-       onmouseout="this.style.transform='scale(1)'; this.style.backgroundColor='#0077b5';">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor" width="20" height="20">
-            <path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/>
-        </svg>
-    </a>
-    <a href="https://orcid.org/0000-0003-3655-9415" target="_blank" title="ORCID"
-       style="display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; background-color: #a6ce39; color: #ffffff; border-radius: 50%; margin: 0 10px; text-decoration: none; box-shadow: 0 4px 6px rgba(0,0,0,0.1); font-weight: bold; font-size: 0.85rem; transition: transform 0.2s;"
-       onmouseover="this.style.transform='scale(1.1)';"
-       onmouseout="this.style.transform='scale(1)';">iD</a>
-
-</div>
-        
-        <div class="resume-section">
-            <h2>Education</h2>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Ph.D., Natural Resources &amp; Sustainability</h3>
-                    <span class="date">2022 – Present</span>
-                </div>
-                <p class="institution">University of Alaska Fairbanks</p>
-                <ul>
-                    <li>Advisor: Dr. Santosh Panda</li>
-                </ul>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">M.S., Remote Sensing &amp; GIS (Geoinformatics)</h3>
-                    <span class="date">2017 – 2019</span>
-                </div>
-                <p class="institution">Indian Institute of Remote Sensing (IIRS), an institute of ISRO, Dehradun, India</p>
-                <ul>
-                    <li>Advisor: Prasun Kumar Gupta</li>
-                </ul>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">B.E., Civil Engineering</h3>
-                    <span class="date">2012 – 2016</span>
-                </div>
-                <p class="institution">Symbiosis Institute of Technology, Pune, India</p>
-            </div>
-
-        </div>
-
-        <div class="resume-section">
-            <h2>Professional Experience</h2>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Summer Research Intern</h3>
-                    <span class="date">May – Aug 2023</span>
-                </div>
-                <p class="institution">Alaska Satellite Facility, University of Alaska Fairbanks</p>
-                <ul>
-                    <li>Applied Synthetic Aperture Radar (SAR) datasets to ecosystem and forest monitoring using OpenSAR Lab.</li>
-                </ul>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">GIS Data Engineer</h3>
-                    <span class="date">May – Dec 2021</span>
-                </div>
-                <p class="institution">HERE Technologies, Mumbai, India</p>
-                <ul>
-                    <li>Built and maintained spatial data pipelines for high-quality map production; contributed to GIS automation, data integration, and quality assurance.</li>
-                </ul>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Geospatial Data Scientist</h3>
-                    <span class="date">Jul 2020 – Mar 2021</span>
-                </div>
-                <p class="institution">Blue Sky Analytics, Gurgaon, India</p>
-                <ul>
-                    <li>Developed geospatial datasets for environmental monitoring.</li>
-                </ul>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Junior Research Fellow</h3>
-                    <span class="date">Jul 2019 – Jul 2020</span>
-                </div>
-                <p class="institution">Indian Institute of Technology, Kharagpur, India</p>
-                <ul>
-                    <li>Modeled climate change impacts on water and sediment fluxes in the Damodar River Basin using the Joint UK Land Environment Simulator (JULES).</li>
-                </ul>
-            </div>
-
-        </div>
-
-        <div class="resume-section">
-            <h2>Teaching Experience</h2>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Teaching Assistant — NRM F338: Introduction to GIS</h3>
-                    <span class="date">Spring 2022, Fall 2026</span>
-                </div>
-                <p class="institution">University of Alaska Fairbanks</p>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Teaching Assistant — NRM F435: GIS Analysis</h3>
-                    <span class="date">Fall 2023, Spring 2027</span>
-                </div>
-                <p class="institution">University of Alaska Fairbanks</p>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Course Developer &amp; Instructor — Remote Sensing of Wildfires</h3>
-                    <span class="date">Summer 2023</span>
-                </div>
-                <p class="institution">AlaskaX · edX</p>
-                <ul>
-                    <li>Developed and taught a course in UAF's edX GIS series; promoted the series at public outreach events.</li>
-                </ul>
-            </div>
-
-        </div>
-
-        <div class="resume-section">
-            <h2>Mentoring</h2>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Undergraduate Research Mentor — FireAID Project</h3>
-                    <span class="date">Fall 2026</span>
-                </div>
-                <p class="institution">University of Alaska Fairbanks &amp; Argonne National Laboratory · Funded by U.S. DOE Office of Science (RENEW, ASCR)</p>
-                <ul>
-                    <li>Mentoring undergraduate students in FireAID, an undergraduate research training program that develops artificial intelligence and deep-learning technologies to fight wildland fire in Alaska, led by the <a href="https://www.cs.uaf.edu/dataailab/FormsTemplate/index_AllFormLinks.html" target="_blank" style="color: #2c3e50;">UAF Data/AI Lab</a> (PI: Dr. Arghya Kusum Das).</li>
-                    <li>Teaching undergraduate researchers remote sensing fundamentals and guiding them in accessing satellite products, analyzing them with Google Earth Engine and Python, and building AI models and apps for their wildfire projects.</li>
-                </ul>
-            </div>
-
-        </div>
-
-        <div class="resume-section">
-            <h2>Fellowships, Scholarships &amp; Awards</h2>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">UAF Troth Yeddha' Ph.D. Fellowship</h3>
-                    <span class="date">2025 – 2026</span>
-                </div>
-                <p class="institution">Research Assistantship &amp; Tuition Award, University of Alaska Fairbanks</p>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Vice Chancellor for Research Graduate Fellowship</h3>
-                    <span class="date">2022 – 2024</span>
-                </div>
-                <p class="institution">Tuition Award, University of Alaska Fairbanks</p>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Walt Begalka Memorial Scholarship</h3>
-                    <span class="date">2024 – 2025</span>
-                </div>
-                <p class="institution">Alaska Society of American Foresters — $1,300</p>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Liu Huang Chou Scholarship</h3>
-                    <span class="date">2022, 2025</span>
-                </div>
-                <p class="institution">University of Alaska Foundation — $750 (2022), $375 (2025)</p>
-            </div>
-
-        </div>
-
-        <div class="resume-section">
-            <h2>Travel Grants</h2>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">AmericaView Graduate Student Travel Grant</h3>
-                    <span class="date">Nov 2026</span>
-                </div>
-                <p class="institution">$500 to attend AGU Fall Meeting 2026, San Francisco, CA</p>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">UAF Graduate School Travel Grant</h3>
-                    <span class="date">Nov 2026</span>
-                </div>
-                <p class="institution">$1,000 to attend AGU Fall Meeting 2026, San Francisco, CA</p>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">UAF Graduate School Travel Grant</h3>
-                    <span class="date">May 2026</span>
-                </div>
-                <p class="institution">$1,500 to attend ForestSAT 2026, Gainesville, FL</p>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">UAF Graduate School Travel Grant</h3>
-                    <span class="date">Apr 2025</span>
-                </div>
-                <p class="institution">$1,500 to attend Alaska GeoSummit, Anchorage, AK</p>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Alaska NSF EPSCoR Summer Travel Award</h3>
-                    <span class="date">Jul 2024</span>
-                </div>
-                <p class="institution">$3,000 to attend Esri User Conference, San Diego, CA</p>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Alaska NSF EPSCoR Fall Travel Award</h3>
-                    <span class="date">Dec 2023</span>
-                </div>
-                <p class="institution">$2,000 to attend AGU Fall Meeting, San Francisco, CA</p>
-            </div>
-
-        </div>
-
-        <div class="resume-section">
-            <h2>Outreach &amp; Science Communication</h2>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Outreach Materials Development</h3>
-                    <span class="date">Summer 2026</span>
-                </div>
-                <p class="institution">University of Alaska Fairbanks</p>
-                <ul>
-                    <li>Developed interactive outreach materials — an Alaska-based satellite-imagery quiz, giveaway merchandise, and a physical LEGO map of Alaska — for public engagement events.</li>
-                </ul>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">AmericaView Alaska Satellite Art Display</h3>
-                    <span class="date">Summer 2022, 2024</span>
-                </div>
-                <p class="institution">University of Alaska Fairbanks</p>
-                <ul>
-                    <li>Developed art displays of satellite imagery showcasing unique geographic areas across Alaska, subsequently featured at multiple public outreach events such as Arctic Fest.</li>
-                </ul>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Public Outreach Events — Science Potpourri, Arctic Research Open House</h3>
-                    <span class="date">2022 – 2024</span>
-                </div>
-                <p class="institution">University of Alaska Fairbanks</p>
-                <ul>
-                    <li>Shared forest health research and satellite data applications with the public; promoted UAF's free edX remote sensing courses.</li>
-                </ul>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Pearl Creek Elementary STEM Family Night</h3>
-                    <span class="date">2022</span>
-                </div>
-                <p class="institution">Fairbanks, AK</p>
-                <ul>
-                    <li>Engaged kids and families with satellite image art displays and a large-format floor Alaska Landsat jigsaw puzzle.</li>
-                </ul>
-            </div>
-
-        </div>
-
-        <div class="resume-section">
-            <h2>Leadership &amp; Volunteer Experience</h2>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Graduate Student Representative</h3>
-                    <span class="date">2024 – 2025</span>
-                </div>
-                <p class="institution">Graduate Academic Advisory Committee (GAAC), University of Alaska Fairbanks</p>
-                <ul>
-                    <li>Served on the committee that oversees, reviews, and approves all graduate-level courses and programs.</li>
-                </ul>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Student Club Officer — Secretary (2024–2025), Treasurer (current)</h3>
-                    <span class="date">2024 – Present</span>
-                </div>
-                <p class="institution">Natural Resources &amp; Environment Graduate Student Association, UAF</p>
-                <ul>
-                    <li>Helped establish the departmental graduate student club and has served in officer roles since its founding.</li>
-                </ul>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Student Club Treasurer</h3>
-                    <span class="date">2023 – 2024</span>
-                </div>
-                <p class="institution">Namaste India Club</p>
-                <ul>
-                    <li>Managed club finances and supported community cultural events.</li>
-                </ul>
-            </div>
-
-            <div class="resume-item">
-                <div class="resume-header">
-                    <h3 class="title">Volunteer Judge</h3>
-                    <span class="date">2022, 2026</span>
-                </div>
-                <p class="institution">Borealis Sun Charter School Science Fair</p>
-                <ul>
-                    <li>Evaluated student projects and encouraged STEM learning.</li>
-                </ul>
-            </div>
-
-        </div>
-
-        <div class="resume-section">
-            <h2>Professional Memberships</h2>
-
-            <ul>
-                <li><strong>Society of American Foresters (SAF)</strong> — Student Member, since 2025</li>
-                <li><strong>American Geophysical Union (AGU)</strong> — Member, since 2023</li>
-            </ul>
-        </div>
-
-        <div class="resume-section">
-            <h2>Technical Skills</h2>
-
-            <ul>
-                <li><strong>Programming:</strong> Python, R</li>
-                <li><strong>GIS &amp; Remote Sensing:</strong> Google Earth Engine, ArcGIS, QGIS, OpenSAR Lab</li>
-                <li><strong>Developer Tools:</strong> Git, Jupyter, VS Code</li>
-            </ul>
-        </div>
+<section class="cv-section"><h2>Education</h2>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Ph.D., University of Alaska Fairbanks</span><span class="cv-date">2022 – Present</span></div><div class="cv-sub">Natural Resources &amp; Sustainability · Advisor: Dr. Santosh Panda</div></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">M.S., Indian Institute of Remote Sensing (IIRS), an institute of ISRO, Dehradun</span><span class="cv-date">2017 – 2019</span></div><div class="cv-sub">Remote Sensing &amp; GIS, Geoinformatics · Advisor: Prasun Kumar Gupta</div></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">B.E., Symbiosis Institute of Technology, Pune</span><span class="cv-date">2012 – 2016</span></div><div class="cv-sub">Civil Engineering</div></div>
+</section>
+<section class="cv-section"><h2>Professional Memberships</h2>
+<p class="cv-line">Society of American Foresters (SAF) — Student Member, since 2025</p>
+<p class="cv-line">American Geophysical Union (AGU) — Member, since 2023</p>
+</section>
+<section class="cv-section"><h2>Publications</h2>
+<p class="cv-pub"><b>1.</b> Sahoo, S., Panda, S.K., Wu, Q., Hutten, K., Brown, D.R.N., &amp; Juday, G.P. (2026). <i>Mapping Aspen Leafminer Damage in Interior Alaska Using a Deep Learning Framework: Comparing PlanetScope and Sentinel-2 for Regional Monitoring.</i> Remote Sensing, 18, 4020. doi:<a href="https://doi.org/10.3390/rs18234020" target="_blank">10.3390/rs18234020</a></p>
+<p class="cv-pub"><b>2.</b> Sahoo, S., Juday, G.P., Panda, S.K., Genet, H., Brown, D.R.N., &amp; Hutten, K. (2025). <i>Interplay of Topography, Fire History, and Climate on Interior Alaska Boreal Forest Vegetation Dynamics in the 21st Century: A Landsat Time-Series Analysis.</i> Forests. doi:<a href="https://doi.org/10.3390/f16050777" target="_blank">10.3390/f16050777</a></p>
+<p class="cv-pub"><b>3.</b> Sahoo, S., Gupta, P.K., &amp; Srivastav, S.K. (2020). <i>Comparative Analysis between VIIRS-DNB and DMSP-OLS Night-time Light Data to Estimate Electric Power Consumption in Uttar Pradesh, India.</i> International Journal of Remote Sensing. doi:<a href="https://doi.org/10.1080/01431161.2019.1693077" target="_blank">10.1080/01431161.2019.1693077</a></p>
+<p class="cv-pub"><b>4.</b> Sahoo, S., Gupta, P.K., &amp; Srivastav, S.K. (2020). <i>Inter-Calibration of DMSP-OLS and SNPP VIIRS-DNB Annual Nighttime Light Composites using Machine Learning.</i> GIScience &amp; Remote Sensing. doi:<a href="https://doi.org/10.1080/15481603.2020.1848323" target="_blank">10.1080/15481603.2020.1848323</a></p>
+<p class="cv-pub"><b>5.</b> Sahoo, S., Lewis, R., Panda, S., Hutten, K., Brown, D., Juday, G., &amp; Das, A.K. (2026). <i>Forest Trend Mapper v1.0.0</i> [Software]. Zenodo. doi:<a href="https://doi.org/10.5281/zenodo.19865390" target="_blank">10.5281/zenodo.19865390</a></p>
+</section>
+<section class="cv-section"><h2>Conference Presentations</h2>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">1. Aspen Leafminer Detection in Interior Alaska from High-resolution Satellite Data using Deep Learning</span><span class="cv-date">May 2026</span></div><div class="cv-sub cv-indent">Sahoo, S., Panda, S.K. — ForestSAT 2026, Gainesville, FL</div></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">2. Forest Trend Mapper: A Cloud Computing Tool for Tracking Landscape Change in Alaska's Boreal Forests</span><span class="cv-date">Apr 2026</span></div><div class="cv-sub cv-indent">Sahoo, S., Panda, S.K., Hutten, K., Juday, G.P., Brown, D.R.N. — IALE North America, Athens, GA</div></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">3. Comparative Analysis of Aspen Leafminer Detection and Severity Assessment Using Multi-Resolution Remote Sensing</span><span class="cv-date">Apr 2025</span></div><div class="cv-sub cv-indent">Sahoo, S., Panda, S.K. — Alaska GeoSummit, Anchorage, AK</div></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">4. Remote Sensing for Forest Health: An Open Forum for Ideas and Insights</span><span class="cv-date">Nov 2024</span></div><div class="cv-sub cv-indent">Sahoo, S., Badola, A., Hutten, K., Panda, S.K. — Alaska Forum on the Environment</div></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">5. Monitoring Forest Disturbances in Alaska using Polarimetric SAR (PolSAR), GC11F-0897</span><span class="cv-date">Dec 2023</span></div><div class="cv-sub cv-indent">Sahoo, S., Panda, S.K., Meyer, F.J. — AGU Fall Meeting, San Francisco, CA</div></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">6. Understanding Climate Drivers of Forest Health and Productivity in Alaska (2000–2021)</span><span class="cv-date">Oct 2022</span></div><div class="cv-sub cv-indent">Sahoo, S., Panda, S.K., Juday, G.P. — 22nd Pecora Memorial Remote Sensing Symposium, Denver, CO</div></div>
+</section>
+<section class="cv-section"><h2>Fellowships, Scholarships &amp; Awards</h2>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">UAF Troth Yeddha' PhD Fellowship</span><span class="cv-date">2025 – 2026</span></div><div class="cv-sub">Research Assistantship &amp; Tuition Award, University of Alaska Fairbanks</div></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Vice Chancellor for Research Graduate Fellowship</span><span class="cv-date">2022 – 2024</span></div><div class="cv-sub">Tuition Award, University of Alaska Fairbanks</div></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Walt Begalka Memorial Scholarship</span><span class="cv-date">2024 – 2025</span></div><div class="cv-sub">Alaska Society of American Foresters — $1,300</div></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Liu Huang Chou Scholarship</span><span class="cv-date">2022, 2025</span></div><div class="cv-sub">University of Alaska Foundation — $750 (2022), $375 (2025)</div></div>
+</section>
+<section class="cv-section"><h2>Travel Grants</h2>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">AmericaView Graduate Student Travel Grant</span><span class="cv-date">Nov 2026</span></div><div class="cv-sub">$500 to attend AGU Fall Meeting 2026, San Francisco, CA</div></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">UAF Graduate School Travel Grant</span><span class="cv-date">Nov 2026</span></div><div class="cv-sub">$1,000 to attend AGU Fall Meeting 2026, San Francisco, CA</div></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">UAF Graduate School Travel Grant</span><span class="cv-date">May 2026</span></div><div class="cv-sub">$1,500 to attend ForestSAT 2026, Gainesville, FL</div></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">UAF Graduate School Travel Grant</span><span class="cv-date">Apr 2025</span></div><div class="cv-sub">$1,500 to attend Alaska GeoSummit, Anchorage, AK</div></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Alaska NSF EPSCoR Summer Travel Award</span><span class="cv-date">Jul 2024</span></div><div class="cv-sub">$3,000 to attend Esri User Conference, San Diego, CA</div></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Alaska NSF EPSCoR Fall Travel Award</span><span class="cv-date">Dec 2023</span></div><div class="cv-sub">$2,000 to attend AGU Fall Meeting, San Francisco, CA</div></div>
+</section>
+<section class="cv-section"><h2>Professional Experience</h2>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Summer Research Intern</span><span class="cv-date">May – Aug 2023</span></div><div class="cv-sub">Alaska Satellite Facility, University of Alaska Fairbanks</div><p class="cv-desc">Applied Synthetic Aperture Radar (SAR) datasets to ecosystem and forest monitoring using OpenSAR Lab.</p></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">GIS Data Engineer</span><span class="cv-date">May – Dec 2021</span></div><div class="cv-sub">HERE Technologies, Mumbai, India</div><p class="cv-desc">Built and maintained spatial data pipelines for high-quality map production; contributed to GIS automation, data integration, and quality assurance.</p></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Geospatial Data Scientist</span><span class="cv-date">Jul 2020 – Mar 2021</span></div><div class="cv-sub">Blue Sky Analytics, Gurgaon, India</div><p class="cv-desc">Developed geospatial datasets for environmental monitoring.</p></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Junior Research Fellow</span><span class="cv-date">Jul 2019 – Jul 2020</span></div><div class="cv-sub">Indian Institute of Technology, Kharagpur</div><p class="cv-desc">Modeled climate change impacts on water and sediment fluxes in the Damodar River Basin using JULES.</p></div>
+</section>
+<section class="cv-section"><h2>Teaching Experience</h2>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Teaching Assistant — NRM F338: Introduction to GIS</span><span class="cv-date">Spring 2022, Fall 2026</span></div><div class="cv-sub">University of Alaska Fairbanks</div></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Teaching Assistant — NRM F435: GIS Analysis</span><span class="cv-date">Fall 2023, Spring 2027</span></div><div class="cv-sub">University of Alaska Fairbanks</div></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Course Developer &amp; Instructor — Remote Sensing of Wildfires</span><span class="cv-date">Summer 2023</span></div><div class="cv-sub">AlaskaX · edX</div><p class="cv-desc">Developed and taught a course in UAF's edX GIS series; promoted the series at public outreach events.</p></div>
+</section>
+<section class="cv-section"><h2>Mentoring</h2>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Undergraduate Research Mentor — FireAID Project</span><span class="cv-date">Fall 2026</span></div><div class="cv-sub">University of Alaska Fairbanks &amp; Argonne National Laboratory · Funded by U.S. DOE Office of Science (RENEW, ASCR)</div><p class="cv-desc">Mentoring undergraduate students in FireAID, an undergraduate research training program that develops artificial intelligence and deep-learning technologies to fight wildland fire in Alaska, led by the <a href="https://www.cs.uaf.edu/dataailab/FormsTemplate/index_AllFormLinks.html" target="_blank">UAF Data/AI Lab</a> (PI: Dr. Arghya Kusum Das).</p><p class="cv-desc">Teaching undergraduate researchers remote sensing fundamentals and guiding them in accessing satellite products, analyzing them with Google Earth Engine and Python, and building AI models and apps for their wildfire projects.</p></div>
+</section>
+<section class="cv-section"><h2>Outreach &amp; Science Communication</h2>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Outreach Materials Development</span><span class="cv-date">Summer 2026</span></div><div class="cv-sub">University of Alaska Fairbanks</div><p class="cv-desc">Developed interactive outreach materials — including an Alaska-based satellite-imagery quiz, giveaway merchandise, and a physical LEGO map of Alaska — for use at public engagement events.</p></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">AmericaView Alaska Satellite Art Display</span><span class="cv-date">Summer 2022, 2024</span></div><div class="cv-sub">University of Alaska Fairbanks</div><p class="cv-desc">Developed art displays of satellite imagery showcasing unique geographic areas across Alaska, subsequently featured at multiple public outreach events such as Arctic Fest.</p></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Public Outreach Events — Science Potpourri, Arctic Research Open House</span><span class="cv-date">2022 – 2024</span></div><div class="cv-sub">University of Alaska Fairbanks</div><p class="cv-desc">Shared forest health research and satellite data applications with the public; promoted UAF's free edX remote sensing courses.</p></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Pearl Creek Elementary STEM Family Night</span><span class="cv-date">2022</span></div><div class="cv-sub">Fairbanks, AK</div><p class="cv-desc">Engaged kids and families with satellite image art displays and a large-format floor Alaska Landsat jigsaw puzzle.</p></div>
+</section>
+<section class="cv-section"><h2>Leadership &amp; Volunteer Experience</h2>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Graduate Student Representative</span><span class="cv-date">2024 – 2025</span></div><div class="cv-sub">Graduate Academic Advisory Committee (GAAC), University of Alaska Fairbanks</div><p class="cv-desc">Served as a graduate student volunteer on the GAAC, which oversees, reviews, and approves all graduate-level courses and programs.</p></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Student Club Officer — Secretary (2024–2025), Treasurer (current)</span><span class="cv-date">2024 – Present</span></div><div class="cv-sub">Natural Resources &amp; Environment Graduate Student Association, UAF</div><p class="cv-desc">Helped establish the departmental graduate student club and has served in officer roles since its founding.</p></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Student Club Treasurer</span><span class="cv-date">2023 – 2024</span></div><div class="cv-sub">Namaste India Club</div><p class="cv-desc">Managed club finances and supported community cultural events.</p></div>
+<div class="cv-entry"><div class="cv-row"><span class="cv-title">Volunteer Judge</span><span class="cv-date">2022, 2026</span></div><div class="cv-sub">Borealis Sun Charter School Science Fair</div><p class="cv-desc">Evaluated student projects and encouraged STEM learning.</p></div>
+</section>
+<section class="cv-section"><h2>Technical Skills</h2>
+<p class="cv-line"><b>Programming:</b> Python, R</p>
+<p class="cv-line"><b>GIS &amp; Remote Sensing:</b> Google Earth Engine, ArcGIS, QGIS, OpenSAR Lab</p>
+<p class="cv-line"><b>Developer Tools:</b> Git, Jupyter, VS Code</p>
+</section>
 
     </div>
 
